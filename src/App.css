@@ -1,0 +1,182 @@
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* BODY */
+body {
+  background: #000;
+  color: white;
+  font-family: Arial, sans-serif;
+}
+
+/* MAIN LAYOUT */
+.instagram {
+  display: flex;
+  min-height: 100vh;
+}
+
+/* SIDEBAR */
+.sidebar {
+  width: 250px;
+  border-right: 1px solid #262626;
+  padding: 20px;
+  position: fixed;
+  height: 100vh;
+  background: #000;
+}
+
+.logo {
+  margin-bottom: 40px;
+  font-size: 28px;
+}
+
+.menu p {
+  padding: 14px 0;
+  font-size: 18px;
+  cursor: pointer;
+}
+
+.menu p:hover {
+  color: #999;
+}
+
+/* FEED */
+.feed {
+  margin-left: 250px;
+  width: 600px;
+  padding: 20px;
+}
+
+/* STORIES */
+.stories {
+  display: flex;
+  overflow-x: auto;
+  gap: 14px;
+  padding-bottom: 20px;
+  margin-bottom: 20px;
+}
+
+.story {
+  text-align: center;
+}
+
+.story-circle {
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+  background: linear-gradient(45deg, orange, pink);
+  padding: 3px;
+}
+
+.story-circle-inner {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  background: #111;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* POST CARD */
+.post {
+  background: #111;
+  border: 1px solid #262626;
+  border-radius: 10px;
+  margin-bottom: 30px;
+}
+
+.post-header {
+  display: flex;
+  align-items: center;
+  padding: 12px;
+}
+
+.post-header img {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+}
+
+.post-user {
+  margin-left: 10px;
+}
+
+.post img {
+  width: 100%;
+}
+
+.post-actions {
+  display: flex;
+  gap: 15px;
+  font-size: 24px;
+  padding: 10px;
+}
+
+.post-info {
+  padding: 0 12px 12px;
+}
+
+/* RIGHT BAR */
+.rightbar {
+  width: 320px;
+  padding: 20px;
+  margin-left: auto;
+}
+
+.profile-box {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 25px;
+}
+
+.profile-img {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+}
+
+.suggested {
+  color: gray;
+  margin-bottom: 20px;
+}
+
+.suggestion {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 15px;
+}
+
+.suggestion button {
+  background: none;
+  border: none;
+  color: #0095f6;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+/* MOBILE */
+@media (max-width: 1000px) {
+  .rightbar {
+    display: none;
+  }
+}
+
+@media (max-width: 768px) {
+  .sidebar {
+    width: 70px;
+  }
+
+  .menu p {
+    font-size: 14px;
+  }
+
+  .feed {
+    margin-left: 70px;
+    width: calc(100% - 70px);
+  }
+}
